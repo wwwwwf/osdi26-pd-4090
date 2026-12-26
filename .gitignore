@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.venv/
+.env
+models/
+*.pt
+*.bin
+*.safetensors
+*.gguf
+*.log
+*.zip
+results/*/
+results/requests.jsonl

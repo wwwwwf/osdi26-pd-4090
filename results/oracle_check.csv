@@ -1,0 +1,3 @@
+run,experts,positions,matched,min_cosine,cpu_first_matches,exact_handoff
+trial,BF16,16,16,0.9995657801628113,4,True
+fp8,FP8,16,15,0.9989582300186157,4,True
